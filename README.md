@@ -13,7 +13,7 @@ Give your agents a shepherd.<br>Shepherd is a redesign of [Herdr](https://herdr.
 - A light that blinks while an agent works, and status lights for everything else
 - A chime when an agent finishes or needs you, with a mute button
 - Rolling hills on the "No space open" sheet
-- Built-in file explorer, search, Git and a code editor
+- Built-in file explorer, search, git and a code editor
 - Space keycaps with `⌃1`–`⌃9` shortcuts
 - A sidebar that folds to a narrow rail with `⌘B`
 
