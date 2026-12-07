@@ -1,6 +1,6 @@
 # Shepherd
 
-A Teenage Engineering inspired layout for the [Herdr](https://herdr.dev) desktop app.
+A calm [Herdr](https://herdr.dev) layout, watched over by an animated sheep.
 
 ![Shepherd](preview.png)
 
@@ -42,7 +42,7 @@ By hand:
 
 To build it from scratch, give your agent [RECIPE.md](RECIPE.md).
 
-Shepherd is a fan project. It is not affiliated with or endorsed by Teenage Engineering.
+The look borrows from Teenage Engineering hardware. Shepherd is a fan project and is not affiliated with or endorsed by Teenage Engineering.
 
 ## License
 

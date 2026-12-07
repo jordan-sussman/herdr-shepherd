@@ -1,6 +1,6 @@
 # Shepherd
 
-Herdr, redesigned like a piece of Teenage Engineering hardware. Calm and minimal, with warm greys, orange accents and clean type, in light or dark. A pixel sheep acts out what your agents are doing, a small meadow grows while they work, and a chime plays when one finishes or needs you. Files, search, Git and a code editor are built in.
+A calm Herdr layout, watched over by an animated sheep. It grazes while your agents are idle, runs while they work, bleats when one needs you and lies down when one is done. A small meadow grows beside it as the work goes on, and a chime plays when an agent finishes. Warm greys, orange accents and clean type, in light or dark, with files, search, Git and a code editor built in.
 
 ![Shepherd](preview.png)
 
