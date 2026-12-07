@@ -22,10 +22,10 @@ A calm [Herdr](https://herdr.dev) layout, watched over by an animated sheep.
 The sheep animates to follow the most urgent thing your agents are doing.
 
 <table><tr>
-<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sheep-graze-dark.gif"><img src="docs/sheep-graze-light.gif" width="128" alt="Grazing"></picture><br><b>Grazing</b><br>All agents are idle.</td>
-<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sheep-run-dark.gif"><img src="docs/sheep-run-light.gif" width="128" alt="Running"></picture><br><b>Running</b><br>An agent is working.</td>
-<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sheep-bleat-dark.gif"><img src="docs/sheep-bleat-light.gif" width="128" alt="Bleating"></picture><br><b>Bleating</b><br>An agent needs you.</td>
-<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sheep-lie-dark.gif"><img src="docs/sheep-lie-light.gif" width="128" alt="Lying down"></picture><br><b>Lying down</b><br>An agent is done.</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sheep-graze-dark.gif"><img src="docs/sheep-graze-light.gif" width="128" alt="Grazing"></picture><br><b>Grazing</b><br>All agents are idle</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sheep-run-dark.gif"><img src="docs/sheep-run-light.gif" width="128" alt="Running"></picture><br><b>Running</b><br>An agent is working</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sheep-bleat-dark.gif"><img src="docs/sheep-bleat-light.gif" width="128" alt="Bleating"></picture><br><b>Bleating</b><br>An agent needs you</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sheep-lie-dark.gif"><img src="docs/sheep-lie-light.gif" width="128" alt="Lying down"></picture><br><b>Lying down</b><br>An agent is done</td>
 </tr></table>
 
 ## Install
