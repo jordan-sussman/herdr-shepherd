@@ -6,7 +6,7 @@ Give your agents a shepherd.<br>Shepherd is a redesign of [Herdr](https://herdr.
 
 ## Highlights
 
-- A redesign of Herdr: layout, themes, type, animations and sounds
+- A redesign of Herdr: layout, themes, fonts, animations and sounds
 - An animated sheep up top that shows what your agents are doing
 - A small meadow that grows while agents work, with a flower and a count for each status
 - A light that blinks while an agent works, and status lights for everything else
