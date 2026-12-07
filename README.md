@@ -19,7 +19,7 @@ A calm [Herdr](https://herdr.dev) layout, watched over by an animated sheep.
 
 ## The sheep
 
-The sheep follows the most urgent thing your agents are doing. Each move is two poses that swap, like an old video game.
+The sheep animates to follow the most urgent thing your agents are doing.
 
 <table><tr>
 <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/sheep-graze-dark.gif"><img src="docs/sheep-graze-light.gif" width="128" alt="Grazing"></picture><br><b>Grazing</b><br>All agents are idle.</td>
