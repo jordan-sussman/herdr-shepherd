@@ -1,9 +1,9 @@
-Instrument
+Shepherd
 Copyright 2026 jordan-sussman
 
 Licensed under the Apache License, Version 2.0 (see LICENSE).
 
-The mods instrument-changes, instrument-files, instrument-help, instrument-pane, instrument-side and instrument-tabs are
+The mods shepherd-changes, shepherd-files, shepherd-help, shepherd-pane, shepherd-side and shepherd-tabs are
 changed copies of Herdr's built-in mods changes, files, help, sheet-pane,
 sheet-side and sheet-tabs (version 0.1.19), which Herdr ships under the
 Apache License, Version 2.0. They were changed for this layout.

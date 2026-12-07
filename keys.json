@@ -1,15 +1,15 @@
 {
-  "layout:instrument": {
-    "cmd-/": "mod.open:instrument-help",
-    "cmd-shift-/": "mod.open:instrument-help",
-    "ctrl-1": "instrument-side.space1",
-    "ctrl-2": "instrument-side.space2",
-    "ctrl-3": "instrument-side.space3",
-    "ctrl-4": "instrument-side.space4",
-    "ctrl-5": "instrument-side.space5",
-    "ctrl-6": "instrument-side.space6",
-    "ctrl-7": "instrument-side.space7",
-    "ctrl-8": "instrument-side.space8",
-    "ctrl-9": "instrument-side.space9"
+  "layout:shepherd": {
+    "cmd-/": "mod.open:shepherd-help",
+    "cmd-shift-/": "mod.open:shepherd-help",
+    "ctrl-1": "shepherd-side.space1",
+    "ctrl-2": "shepherd-side.space2",
+    "ctrl-3": "shepherd-side.space3",
+    "ctrl-4": "shepherd-side.space4",
+    "ctrl-5": "shepherd-side.space5",
+    "ctrl-6": "shepherd-side.space6",
+    "ctrl-7": "shepherd-side.space7",
+    "ctrl-8": "shepherd-side.space8",
+    "ctrl-9": "shepherd-side.space9"
   }
 }

@@ -1,0 +1,2 @@
+{ "place": "none", "overlay": { "width": 280, "height": 184 },
+  "palette": [{ "title": "Theme…", "command": "mod.open", "args": { "name": "shepherd-theme" }, "words": "appearance light dark terminals" }] }
