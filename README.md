@@ -7,11 +7,11 @@ Give your agents a shepherd.<br>Shepherd is a redesign of [Herdr](https://herdr.
 ## Highlights
 
 - A redesign of Herdr: layout, themes, type, animations and sounds
-- Light and dark themes, plus a light theme with dark terminals, switched from the sidebar
 - A pixel sheep up top that shows what your agents are doing
 - A small meadow that grows while agents work, with a flower and a count for each status
 - A light that blinks while an agent works, and status lights for everything else
 - A chime when an agent finishes or needs you, with a mute button
+- Light and dark themes, plus a light theme with dark terminals, switched from the sidebar
 - Rolling hills on the "No space open" sheet
 - Built-in file explorer, search, git and a code editor
 - Space keycaps with `⌃1`–`⌃9` shortcuts
