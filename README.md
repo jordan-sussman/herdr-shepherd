@@ -1,6 +1,6 @@
 # Shepherd
 
-Give your agents a shepherd. Herdr Shepherd is a [Herdr](https://herdr.dev) layout with an animated sheep.
+Give your agents a shepherd. Shepherd is a redesign of [Herdr](https://herdr.dev) with an animated sheep that shows what your agents are doing.
 
 ![Shepherd](preview.png)
 
