@@ -1,6 +1,6 @@
 # Shepherd
 
-A calm [Herdr](https://herdr.dev) layout, watched over by an animated sheep.
+Give your agents a shepherd. Herdr Shepherd is a [Herdr](https://herdr.dev) layout with an animated sheep.
 
 ![Shepherd](preview.png)
 

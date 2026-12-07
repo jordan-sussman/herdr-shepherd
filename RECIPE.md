@@ -1,6 +1,6 @@
 # Shepherd
 
-A calm Herdr layout, watched over by an animated sheep. It grazes while your agents are idle, runs while they work, bleats when one needs you and lies down when one is done. A small meadow grows beside it as the work goes on, and a chime plays when an agent finishes. Warm greys, orange accents and clean type, in light or dark, with files, search, Git and a code editor built in.
+Give your agents a shepherd. Herdr Shepherd turns agent status into a small animated sheep that grazes while they're idle, runs while they work, bleats when one needs you and lies down when one is done. A meadow grows beside it as the work goes on, and a chime plays when an agent finishes, so a long session feels like progress rather than a wall of panes. Warm greys and orange accents in light or dark mode, with files, search, Git and a code editor built in.
 
 ![Shepherd](preview.png)
 
