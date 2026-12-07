@@ -1,6 +1,6 @@
 # Shepherd
 
-A redesign of Herdr featuring an animated sheep that grazes while your agents are idle, runs while they work, bleats when one needs you, and lies down when done. It introduces a new look, animations, optional sound effects, and themes, with a file explorer, search, Git, and a code editor built in.
+A redesign of Herdr featuring an animated sheep that grazes while your agents are idle, runs while they work, bleats when one needs you, and lies down when done. It introduces a new look, animations, optional sound effects, and themes, with a file explorer, search, git, and a code editor built in.
 
 ![Shepherd](preview.png)
 
