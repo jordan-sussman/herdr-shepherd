@@ -125,8 +125,8 @@ export default class SheetSide extends View {
     }
   }
 
-  // The grille glows softly three times when any agent finishes (green) or needs you (red), even the one you're
-  // looking at: Herdr marks that one idle, not done, so working → idle counts as finishing.
+  // When any agent finishes or needs you, the sheep chews or bleats and the rail's grille glows, three times. This
+  // includes the agent you're looking at: Herdr marks that one idle, not done, so working → idle counts as finishing.
   watchAlerts(cx) {
     const now = new Map(agents().map(a => [a.address, a.status]));
     const before = this.statuses;
