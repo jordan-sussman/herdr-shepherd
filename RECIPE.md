@@ -1,6 +1,6 @@
 # Shepherd
 
-A complete redesign of Herdr, with a shepherd for your agents. New layout, themes, type, animations and sounds, in light or dark. A small animated sheep grazes while your agents are idle, runs while they work, bleats when one needs you and lies down when one is done. A meadow grows beside it as the work goes on, and a chime plays when an agent finishes, so a long session feels like progress rather than a wall of panes. Files, search, Git and a code editor are built in.
+A redesign of Herdr, with a shepherd for your agents. New layout, themes, type, animations and sounds, in light or dark. A small animated sheep grazes while your agents are idle, runs while they work, bleats when one needs you and lies down when one is done. A meadow grows beside it as the work goes on, and a chime plays when an agent finishes, so a long session feels like progress rather than a wall of panes. Files, search, Git and a code editor are built in.
 
 ![Shepherd](preview.png)
 

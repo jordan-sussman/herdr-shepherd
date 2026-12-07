@@ -6,7 +6,7 @@ Give your agents a shepherd. Herdr Shepherd is a [Herdr](https://herdr.dev) layo
 
 ## Highlights
 
-- A complete redesign for Herdr: layout, themes, type, animations and sounds
+- A redesign of Herdr: layout, themes, type, animations and sounds
 - Light and dark themes, plus a light theme with dark terminals, switched from the sidebar
 - A pixel sheep up top that shows what your agents are doing
 - A small meadow that grows while agents work, with a flower and a count for each status
