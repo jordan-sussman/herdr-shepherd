@@ -42,7 +42,7 @@ By hand:
 
 To build it from scratch, give your agent [RECIPE.md](RECIPE.md).
 
-The look borrows from Teenage Engineering hardware. Shepherd is a fan project and is not affiliated with or endorsed by Teenage Engineering.
+The look borrows from Teenage Engineering hardware. Shepherd is an unofficial project and is not affiliated with or endorsed by Teenage Engineering.
 
 ## License
 
